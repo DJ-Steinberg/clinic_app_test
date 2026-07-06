@@ -1,0 +1,10 @@
+# Auto-generated SQLite database (recreated & seeded on first run)
+clinic.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Streamlit / local run artifacts
+streamlit_run.log
+.streamlit/secrets.toml
